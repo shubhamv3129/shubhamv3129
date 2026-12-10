@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Shubham Vishwakarma — Generative AI Architect &amp; Multi-Agent Systems Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="78%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#4285F4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#4285F4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="18%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#34A853" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34A853" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="38%" stop-color="#34A853"/>
+      <stop offset="72%" stop-color="#FBBC04"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="node-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="rounded-frame">
+      <rect x="0" y="0" width="1200" height="280" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded-frame)">
+    <!-- Canvas & subtle blueprint grid -->
+    <rect width="1200" height="280" fill="url(#bg-dark)"/>
+    <rect width="1200" height="280" fill="url(#grid-dark)"/>
+    <rect width="1200" height="280" fill="url(#glow-blue)"/>
+    <rect width="1200" height="280" fill="url(#glow-emerald)"/>
+
+    <!-- Top & bottom hairline accents -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line)"/>
+    <rect x="1" y="1" width="1198" height="278" rx="15" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1"/>
+
+    <!-- Left Typography Column -->
+    <g transform="translate(56, 50)">
+      <!-- Eyebrow Badge -->
+      <rect x="0" y="0" width="374" height="28" rx="14" fill="#1E293B" stroke="#4285F4" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#34A853"/>
+      <text x="28" y="18.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#93C5FD">GENERATIVE AI ARCHITECT  •  SYSTEMS ENGINEER</text>
+
+      <!-- Name -->
+      <text x="0" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Shubham Vishwakarma</text>
+
+      <!-- Tagline -->
+      <text x="0" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#94A3B8">Designing production-grade <tspan fill="#E2E8F0" font-weight="600">Full-Duplex Voice Agents</tspan>, <tspan fill="#E2E8F0" font-weight="600">Enterprise RAG</tspan>,</text>
+      <text x="0" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#94A3B8"><tspan fill="#E2E8F0" font-weight="600">Multi-Agent Orchestration</tspan> &amp; <tspan fill="#E2E8F0" font-weight="600">Cloud FinOps / AppSec</tspan> systems.</text>
+
+      <!-- Bottom domain pills -->
+      <g transform="translate(0, 178)">
+        <rect x="0" y="0" width="128" height="26" rx="6" fill="#0F172A" stroke="#4285F4" stroke-opacity="0.5"/>
+        <text x="64" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#93C5FD">Gemini Live</text>
+
+        <rect x="138" y="0" width="126" height="26" rx="6" fill="#0F172A" stroke="#34A853" stroke-opacity="0.5"/>
+        <text x="201" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#86EFAC">Google ADK</text>
+
+        <rect x="274" y="0" width="146" height="26" rx="6" fill="#0F172A" stroke="#FBBC04" stroke-opacity="0.5"/>
+        <text x="347" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#FDE047">BigQuery RAG</text>
+
+        <rect x="430" y="0" width="144" height="26" rx="6" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.5"/>
+        <text x="502" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#DDD6FE">Cloud &amp; AppSec</text>
+      </g>
+    </g>
+
+    <!-- Right Architectural Multi-Agent & Voice Motif -->
+    <g transform="translate(835, 36)">
+      <!-- Subtle connecting edges -->
+      <line x1="155" y1="104" x2="55" y2="42" stroke="#4285F4" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <line x1="155" y1="104" x2="270" y2="46" stroke="#34A853" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <line x1="155" y1="104" x2="62" y2="174" stroke="#FBBC04" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <line x1="155" y1="104" x2="265" y2="170" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+      <!-- Outer Orbit Ring -->
+      <circle cx="155" cy="104" r="88" fill="none" stroke="#334155" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 6"/>
+
+      <!-- Center Orchestrator Core -->
+      <rect x="111" y="76" width="88" height="56" rx="12" fill="url(#node-grad)" stroke="#4285F4" stroke-width="1.5"/>
+      <text x="155" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#F8FAFC">AGENT</text>
+      <text x="155" y="117" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#60A5FA">ORCHESTRATOR</text>
+
+      <!-- Node 1: Voice / Audio Waveform -->
+      <rect x="8" y="18" width="96" height="44" rx="10" fill="url(#node-grad)" stroke="#4285F4" stroke-opacity="0.7" stroke-width="1.2"/>
+      <g transform="translate(22, 31)" fill="#60A5FA">
+        <rect x="0" y="6" width="3" height="8" rx="1.5"/>
+        <rect x="6" y="2" width="3" height="16" rx="1.5"/>
+        <rect x="12" y="5" width="3" height="10" rx="1.5"/>
+        <rect x="18" y="0" width="3" height="20" rx="1.5"/>
+        <rect x="24" y="4" width="3" height="12" rx="1.5"/>
+      </g>
+      <text x="58" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#E2E8F0">VOICE</text>
+
+      <!-- Node 2: RAG / Vector -->
+      <rect x="220" y="22" width="98" height="44" rx="10" fill="url(#node-grad)" stroke="#34A853" stroke-opacity="0.7" stroke-width="1.2"/>
+      <circle cx="238" cy="44" r="5" fill="#34A853"/>
+      <text x="251" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#E2E8F0">VECTOR</text>
+
+      <!-- Node 3: Multimodal -->
+      <rect x="8" y="152" width="106" height="44" rx="10" fill="url(#node-grad)" stroke="#FBBC04" stroke-opacity="0.7" stroke-width="1.2"/>
+      <circle cx="26" cy="174" r="5" fill="#FBBC04"/>
+      <text x="38" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#E2E8F0">VISION</text>
+
+      <!-- Node 4: Cloud & Sec -->
+      <rect x="212" y="148" width="108" height="44" rx="10" fill="url(#node-grad)" stroke="#A78BFA" stroke-opacity="0.7" stroke-width="1.2"/>
+      <circle cx="230" cy="170" r="5" fill="#A78BFA"/>
+      <text x="242" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#E2E8F0">FINOPS</text>
+    </g>
+  </g>
+</svg>
